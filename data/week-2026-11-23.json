@@ -5,10 +5,10 @@
     "Run",
     "Swim"
   ],
-  "total_distance_km": 32.87,
-  "total_moving_time_min": 168.1,
-  "activity_count": 5,
-  "avg_suffer_score": 28.6,
+  "total_distance_km": 42.85,
+  "total_moving_time_min": 210.3,
+  "activity_count": 6,
+  "avg_suffer_score": 38.3,
   "activities": [
     {
       "id": 21111148987,
@@ -87,6 +87,22 @@
       "suffer_score": 12.0,
       "city": "Montpellier",
       "state": "Hérault",
+      "country": "France",
+      "photo": null
+    },
+    {
+      "id": 21162616209,
+      "name": "20km de Montpellier (demie = 10km)",
+      "description": "3x3km@MP + test gel",
+      "type": "Run",
+      "date": "2026-11-29",
+      "distance_km": 9.98,
+      "moving_time_min": 42.2,
+      "average_speed_m_s": 3.939,
+      "average_heartrate": 160.9,
+      "suffer_score": 87.0,
+      "city": "Montpellier",
+      "state": "Occitanie",
       "country": "France",
       "photo": null
     }
