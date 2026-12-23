@@ -5,10 +5,10 @@
     "Run",
     "Swim"
   ],
-  "total_distance_km": 2.65,
-  "total_moving_time_min": 16.0,
-  "activity_count": 2,
-  "avg_suffer_score": 7.5,
+  "total_distance_km": 3.96,
+  "total_moving_time_min": 23.1,
+  "activity_count": 3,
+  "avg_suffer_score": 6.7,
   "activities": [
     {
       "id": 21434403036,
@@ -40,6 +40,22 @@
       "city": "三麻雀村",
       "state": "朗格多克-鲁西永 南部-比利牛斯",
       "country": "法国",
+      "photo": null
+    },
+    {
+      "id": 21440889355,
+      "name": "晨跑",
+      "description": null,
+      "type": "Run",
+      "date": "2026-12-23",
+      "distance_km": 1.31,
+      "moving_time_min": 7.2,
+      "average_speed_m_s": 3.062,
+      "average_heartrate": 141.7,
+      "suffer_score": 5.0,
+      "city": null,
+      "state": null,
+      "country": null,
       "photo": null
     }
   ],
