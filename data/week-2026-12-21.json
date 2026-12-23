@@ -5,10 +5,10 @@
     "Run",
     "Swim"
   ],
-  "total_distance_km": 0.34,
-  "total_moving_time_min": 2.1,
-  "activity_count": 1,
-  "avg_suffer_score": 0.0,
+  "total_distance_km": 2.65,
+  "total_moving_time_min": 16.0,
+  "activity_count": 2,
+  "avg_suffer_score": 7.5,
   "activities": [
     {
       "id": 21434403036,
@@ -24,6 +24,22 @@
       "city": null,
       "state": null,
       "country": null,
+      "photo": null
+    },
+    {
+      "id": 21440368514,
+      "name": "Morning Run",
+      "description": null,
+      "type": "Run",
+      "date": "2026-12-23",
+      "distance_km": 2.31,
+      "moving_time_min": 13.8,
+      "average_speed_m_s": 2.79,
+      "average_heartrate": 146.1,
+      "suffer_score": 15.0,
+      "city": "Saint-Mathieu-de-Tréviers",
+      "state": "Languedoc-Roussillon Midi-Pyrénées",
+      "country": "France",
       "photo": null
     }
   ],
